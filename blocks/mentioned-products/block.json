@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "meg-product-articles/mentioned-products",
+	"title": "MEG Products mentioned",
+	"category": "woocommerce",
+	"icon": "products",
+	"description": "The products linked to a post.",
+	"textdomain": "meg-product-articles",
+	"usesContext": [ "postId" ],
+	"attributes": {
+		"postId": { "type": "integer", "default": 0 },
+		"heading": { "type": "string", "default": "" }
+	},
+	"supports": { "align": [ "wide" ], "html": false, "spacing": { "margin": true, "padding": true } },
+	"editorScript": "file:./editor.js"
+}

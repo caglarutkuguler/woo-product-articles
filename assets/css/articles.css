@@ -1,0 +1,83 @@
+.megv-art {
+	clear: both;
+	margin: 2.5rem 0;
+	overflow-wrap: break-word;
+}
+
+.megv-art * {
+	box-sizing: border-box;
+}
+
+.megv-art ul.megv-art-articles__list,
+.megv-art-products ul.products {
+	display: grid !important;
+	grid-template-columns: repeat(auto-fill, minmax(min(200px, 100%), 1fr));
+	gap: 1.5rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.megv-art-products ul.products::before,
+.megv-art-products ul.products::after {
+	content: none !important;
+}
+
+.megv-art-products ul.products li.product {
+	float: none !important;
+	width: 100% !important;
+	min-width: 0;
+	margin: 0 !important;
+	overflow-wrap: anywhere;
+	text-align: center;
+}
+
+.megv-art-products ul.products li.product img {
+	max-width: 100%;
+	height: auto;
+}
+
+.megv-art-products ul.products li.product .button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 44px;
+	max-width: 100%;
+	text-align: center;
+}
+
+.megv-art .megv-art-card {
+	min-width: 0;
+	margin: 0;
+	overflow-wrap: break-word;
+}
+
+.megv-art-card__image,
+.megv-art-card__image img {
+	display: block;
+	width: 100%;
+}
+
+.megv-art-card__image img {
+	aspect-ratio: 3 / 2;
+	height: auto;
+	object-fit: cover;
+}
+
+.megv-art .megv-art-card__title {
+	margin: 0.5rem 0 0;
+	font-size: 1.1rem;
+	line-height: 1.35;
+}
+
+.megv-art .megv-art-card__title a {
+	display: flex;
+	align-items: flex-start;
+	min-height: 44px;
+}
+
+.megv-art .megv-art-card__date,
+.megv-art .megv-art-card__excerpt {
+	margin: 0.25rem 0 0;
+	font-size: 0.9rem;
+}

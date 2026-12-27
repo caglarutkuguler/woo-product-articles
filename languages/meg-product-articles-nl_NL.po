@@ -1,0 +1,316 @@
+# Copyright (C) 2026 MEG Venture
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MEG Product Articles for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/meg-product-articles\n"
+"POT-Creation-Date: 2026-12-27T05:23:04+03:00\n"
+"PO-Revision-Date: 2026-12-27 05:27+0300\n"
+"Last-Translator: MEG Venture\n"
+"Language-Team: nl_NL\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: meg-product-articles\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: meg-product-articles.php
+msgid "MEG Product Articles for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: meg-product-articles.php
+msgid ""
+"Shows your posts on the related product and category pages, and the products"
+" a post mentions under the post."
+msgstr ""
+"Toont uw berichten op de bijbehorende product- en categoriepagina's, en de "
+"producten die in een bericht worden genoemd, onder het bericht."
+
+#. Author of the plugin
+#: meg-product-articles.php
+msgid "MEG Venture"
+msgstr ""
+
+#. Author URI of the plugin
+#: meg-product-articles.php
+msgid "https://megventure.com"
+msgstr ""
+
+#: includes/class-admin.php:123
+msgid "Not visible to you"
+msgstr "Niet zichtbaar voor u"
+
+#: includes/class-admin.php:134
+msgid "Linked products"
+msgstr "Gekoppelde producten"
+
+#: includes/class-admin.php:146
+msgid "Products this post is about"
+msgstr "Producten waar dit bericht over gaat"
+
+#: includes/class-admin.php:148
+msgid "Search by name or SKU"
+msgstr "Zoeken op naam of SKU"
+
+#: includes/class-admin.php:158
+msgid "Also linked because the content shows them:"
+msgstr "Ook gekoppeld omdat de inhoud ze toont:"
+
+#: includes/class-admin.php:218 includes/class-storefront.php:265
+#: includes/class-storefront.php:324
+msgid "Related articles"
+msgstr "Gerelateerde berichten"
+
+#: includes/class-admin.php:247 includes/class-storefront.php:232
+msgid "(no title)"
+msgstr "(geen titel)"
+
+#: includes/class-admin.php:258
+msgid "(shown in the content)"
+msgstr "(getoond in de inhoud)"
+
+#: includes/class-admin.php:263
+msgid "Untick to remove a link, then update the product."
+msgstr ""
+"Haal het vinkje weg om een koppeling te verwijderen en werk daarna het "
+"product bij."
+
+#: includes/class-admin.php:265
+msgid "Add articles"
+msgstr "Berichten toevoegen"
+
+#: includes/class-admin.php:266
+msgid "Search by title"
+msgstr "Zoeken op titel"
+
+#: includes/class-admin.php:305
+msgid ""
+"Posts in these categories are listed on this product category page, together"
+" with posts linked to its products."
+msgstr ""
+"Berichten in deze categorieën worden op deze productcategoriepagina getoond,"
+" samen met berichten die aan de producten zijn gekoppeld."
+
+#: includes/class-admin.php:314 includes/class-admin.php:326
+msgid "Post categories"
+msgstr "Berichtcategorieën"
+
+#. translators: 1: posts checked, 2: all posts.
+#: includes/class-scanner.php:50
+#, php-format
+msgid "Checking posts: %1$s of %2$s"
+msgstr "Berichten controleren: %1$s van %2$s"
+
+#. translators: 1: posts checked, 2: posts with linked products.
+#: includes/class-scanner.php:52
+#, php-format
+msgid "Finished. Posts checked: %1$s. Posts with linked products: %2$s."
+msgstr ""
+"Klaar. Gecontroleerde berichten: %1$s. Berichten met gekoppelde producten: "
+"%2$s."
+
+#: includes/class-scanner.php:53
+msgid "The scan stopped. Press the button to continue."
+msgstr "De scan is gestopt. Klik op de knop om verder te gaan."
+
+#: includes/class-scanner.php:64 includes/class-settings.php:189
+msgid "Existing posts"
+msgstr "Bestaande berichten"
+
+#: includes/class-scanner.php:65
+msgid "Scan existing posts"
+msgstr "Bestaande berichten scannen"
+
+#: includes/class-scanner.php:68
+msgid ""
+"Links the products that posts written earlier already show with WooCommerce "
+"blocks or shortcodes. Products you picked by hand are kept. You can run it "
+"again at any time."
+msgstr ""
+"Koppelt de producten die eerder geschreven berichten al tonen met "
+"WooCommerce-blokken of shortcodes. Producten die handmatig zijn gekozen, "
+"blijven behouden. De scan kan op elk moment opnieuw worden uitgevoerd."
+
+#: includes/class-settings.php:78
+msgid "Settings"
+msgstr "Instellingen"
+
+#: includes/class-settings.php:92 includes/class-settings.php:141
+msgid "Product articles"
+msgstr "Productberichten"
+
+#. translators: 1: field name, 2: smallest number, 3: largest number.
+#: includes/class-settings.php:115
+#, php-format
+msgid "%1$s was not changed. Enter a whole number from %2$d to %3$d."
+msgstr "%1$s is niet gewijzigd. Voer een geheel getal in van %2$d tot %3$d."
+
+#: includes/class-settings.php:142
+msgid ""
+"Link posts to products in the post editor or on the product edit screen. "
+"Products shown in a post with WooCommerce blocks or shortcodes are linked "
+"when the post is saved."
+msgstr ""
+"Koppel berichten aan producten in de berichteneditor of op het "
+"bewerkingsscherm van het product. Producten die in een bericht worden "
+"getoond met WooCommerce-blokken of shortcodes, worden gekoppeld wanneer het "
+"bericht wordt opgeslagen."
+
+#: includes/class-settings.php:146
+msgid "Related articles on product pages"
+msgstr "Gerelateerde berichten op productpagina's"
+
+#: includes/class-settings.php:150
+msgid "In a product tab"
+msgstr "In een producttabblad"
+
+#: includes/class-settings.php:151
+msgid "In a section below the product"
+msgstr "In een sectie onder het product"
+
+#: includes/class-settings.php:152
+msgid "Only where I add the block or shortcode"
+msgstr "Alleen waar ik het blok of de shortcode toevoeg"
+
+#: includes/class-settings.php:155
+msgid "Articles on a product page"
+msgstr "Berichten op een productpagina"
+
+#: includes/class-settings.php:158
+msgid "Product category pages"
+msgstr "Productcategoriepagina's"
+
+#: includes/class-settings.php:161
+msgid "Show related articles below the products"
+msgstr "Gerelateerde berichten onder de producten tonen"
+
+#: includes/class-settings.php:163
+msgid "Articles on a category page"
+msgstr "Berichten op een categoriepagina"
+
+#: includes/class-settings.php:166 includes/class-storefront.php:154
+msgid "Products mentioned"
+msgstr "Genoemde producten"
+
+#: includes/class-settings.php:169
+msgid "Show the linked products at the end of each post"
+msgstr "De gekoppelde producten aan het eind van elk bericht tonen"
+
+#: includes/class-settings.php:171
+msgid "Products at the end of a post"
+msgstr "Producten aan het eind van een bericht"
+
+#: includes/class-settings.php:174
+msgid "Structured data"
+msgstr "Gestructureerde gegevens"
+
+#: includes/class-settings.php:177
+msgid "Tell search engines which products a post mentions"
+msgstr "Zoekmachines laten weten welke producten een bericht noemt"
+
+#: includes/class-settings.php:178
+msgid "Nothing is added while a known SEO plugin is active."
+msgstr "Er wordt niets toegevoegd zolang een bekende SEO-plug-in actief is."
+
+#: includes/class-settings.php:182
+msgid "Uninstall"
+msgstr "Verwijderen"
+
+#: includes/class-settings.php:185
+msgid "Delete the settings and all product links when the plugin is deleted"
+msgstr ""
+"De instellingen en alle productkoppelingen verwijderen wanneer de plug-in "
+"wordt verwijderd"
+
+#. translators: %s: product category name.
+#: includes/class-storefront.php:285
+#, php-format
+msgid "Articles about %s"
+msgstr "Berichten over %s"
+
+#: meg-product-articles.php:106
+msgid ""
+"MEG Product Articles for WooCommerce needs WooCommerce to be installed and "
+"active."
+msgstr ""
+"MEG Product Articles for WooCommerce vereist dat WooCommerce is "
+"geïnstalleerd en actief is."
+
+#: blocks/mentioned-products/editor.js:18
+msgid "Products"
+msgstr "Producten"
+
+#: blocks/mentioned-products/editor.js:20 blocks/related-articles/editor.js:39
+msgid "Heading"
+msgstr "Kop"
+
+#: blocks/mentioned-products/editor.js:32
+msgid "MEG Products mentioned"
+msgstr "MEG Genoemde producten"
+
+#: blocks/mentioned-products/editor.js:33
+msgid "The products linked to this post are listed here on the shop."
+msgstr ""
+"De producten die aan dit bericht zijn gekoppeld, worden hier in de winkel "
+"weergegeven."
+
+#: blocks/related-articles/editor.js:37
+msgid "Articles"
+msgstr "Berichten"
+
+#: blocks/related-articles/editor.js:47
+msgid "Number of articles"
+msgstr "Aantal berichten"
+
+#: blocks/related-articles/editor.js:47
+msgid "Empty uses the shop setting."
+msgstr "Leeg laten om de winkelinstelling te gebruiken."
+
+#: blocks/related-articles/editor.js:48
+msgid "Product ID"
+msgstr "Product-ID"
+
+#: blocks/related-articles/editor.js:48
+msgid "Empty uses the product or category being viewed."
+msgstr ""
+"Leeg laten om het product of de categorie te gebruiken die wordt bekeken."
+
+#: blocks/related-articles/editor.js:49
+msgid "Product category ID"
+msgstr "Productcategorie-ID"
+
+#: blocks/related-articles/editor.js:54
+msgid "MEG Related articles"
+msgstr "MEG Gerelateerde berichten"
+
+#: blocks/related-articles/editor.js:55
+msgid ""
+"Articles for the product or product category are listed here on the shop."
+msgstr ""
+"Berichten voor het product of de productcategorie worden hier in de winkel "
+"weergegeven."
+
+#: blocks/mentioned-products/block.json
+msgctxt "block title"
+msgid "MEG Products mentioned"
+msgstr "MEG Genoemde producten"
+
+#: blocks/mentioned-products/block.json
+msgctxt "block description"
+msgid "The products linked to a post."
+msgstr "De producten die aan een bericht zijn gekoppeld."
+
+#: blocks/related-articles/block.json
+msgctxt "block title"
+msgid "MEG Related articles"
+msgstr "MEG Gerelateerde berichten"
+
+#: blocks/related-articles/block.json
+msgctxt "block description"
+msgid "Posts linked to a product, or about a product category."
+msgstr ""
+"Berichten die aan een product zijn gekoppeld, of over een productcategorie."
